@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "comunidad-senior",
+    "slug": "comunidad-senior",
+    "scheme": "comunidad-senior",
+    "entryPoint": "node_modules/expo-router/entry",
+    "splash": {
+      "image": "./assets/mis_abuelos_2026.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    }
+  }
+}
